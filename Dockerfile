@@ -1,4 +1,9 @@
 
 FROM ghcr.io/ylianst/meshcentral:latest
 
-EXPOSE 443
+COPY config.json /opt/meshcentral/meshcentral-data/config.json
+
+ENV PORT=10000
+ENV DYNAMIC_CONFIG=false
+
+EXPOSE 10000
