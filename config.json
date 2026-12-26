@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "cert": "remote-render.onrender.com",
+    "port": 10000,
+    "aliasPort": 443,
+    "redirPort": 0,
+    "tlsOffload": true,
+    "AgentPong": 300
+  },
+  "domains": {
+    "": {
+      "title": "Remote Render",
+      "newAccounts": true,
+      "certUrl": "https://remote-render.onrender.com/"
+    }
+  }
+}
