@@ -1,4 +1,3 @@
-
 {
   "settings": {
     "cert": "remote-render.onrender.com",
@@ -6,8 +5,7 @@
     "aliasPort": 443,
     "redirPort": 0,
     "tlsOffload": true,
-    "AgentPong": 300,
-    "debug": "agent,cert,relay,webrelay,web,webrequest"
+    "AgentPong": 300
   },
   "domains": {
     "": {
