@@ -5,15 +5,7 @@
     "aliasPort": 443,
     "redirPort": 0,
     "tlsOffload": true,
-    "agentPong": 300,
-    "log": [
-      "webrequest",
-      "relay",
-      "webrelay",
-      "websocket",
-      "agent",
-      "cert"
-    ]
+    "AgentPong": 300
   },
   "domains": {
     "": {
