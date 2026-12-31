@@ -2,7 +2,7 @@ FROM node:26-bookworm-slim
 
 WORKDIR /opt/meshcentral
 
-RUN npm install --omit=dev meshcentral@1.3.3
+RUN npm install meshcentral
 
 COPY config.json /opt/meshcentral/meshcentral-data/config.json
 
